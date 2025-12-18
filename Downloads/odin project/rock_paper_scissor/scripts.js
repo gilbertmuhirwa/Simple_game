@@ -78,10 +78,10 @@ function endGame() {
   choiceButtons.forEach(btn => btn.disabled = true);
 
   if (humanScore > computerScore) {
-    roundResultEl.textContent = "🎉 You win the game!";
+    roundResultEl.textContent = " You win the game!";
     roundResultEl.className = "round-result win";
   } else if (computerScore > humanScore) {
-    roundResultEl.textContent = "😢 Computer wins the game!";
+    roundResultEl.textContent = " Computer wins the game!";
     roundResultEl.className = "round-result lose";
   } else {
     roundResultEl.textContent = "It's a tie game!";
